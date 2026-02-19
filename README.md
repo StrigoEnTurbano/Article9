@@ -1,0 +1,1 @@
+Пример для [статьи](https://habr.com/ru/companies/first/articles/1001216/) по интеграции F# и Godot.

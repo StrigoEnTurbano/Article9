@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://dux875j8wf66y"]
+
+[ext_resource type="Script" uid="uid://ca8slgul4pkc3" path="res://SummonFSharp.cs" id="1_krjcq"]
+
+[node name="MySceneOnlyCode" type="Node"]
+script = ExtResource("1_krjcq")
+metadata/_custom_type_script = "uid://ca8slgul4pkc3"

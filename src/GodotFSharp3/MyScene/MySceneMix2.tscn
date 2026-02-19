@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://1debw3puk8vl"]
+
+[ext_resource type="Script" uid="uid://ca8slgul4pkc3" path="res://SummonFSharp.cs" id="1_j3t6j"]
+
+[node name="MySceneMix" type="Node"]
+script = ExtResource("1_j3t6j")
+metadata/_custom_type_script = "uid://ca8slgul4pkc3"

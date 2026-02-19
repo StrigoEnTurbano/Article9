@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbchfmefsirhp"]
+
+[ext_resource type="Script" uid="uid://ca8slgul4pkc3" path="res://SummonFSharp.cs" id="1_xc4l0"]
+
+[node name="CmdlineUserArgs" type="Node"]
+script = ExtResource("1_xc4l0")
+metadata/_custom_type_script = "uid://ca8slgul4pkc3"
